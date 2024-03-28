@@ -1,8 +1,5 @@
 # API Reference - @das-dui/api-client
 
-
-# @das-dui/api-client
-
 ## Overview
 
 The `@das-dui/api-client` package provides a convenient way to interact with the Sdui API. It abstracts away the complexities of making HTTP requests and handling authentication, allowing you to focus on building your application.
