@@ -104,6 +104,21 @@ public getNewsByPage({
   - `userId`: (Optional) User ID.
 - Returns: A Promise resolving to the AxiosResponse containing the news.
 
+##### `getNewsById`
+
+```typescript
+public getNewsById({
+  newsId
+}: {
+  newsId: number
+}): Promise<AxiosResponse<BaseResponse<NewsResponse.News>>>
+```
+
+- Retrieves news post by id.
+- Parameters:
+  - `newsId`: News Id.
+- Returns: A Promise resolving to the AxiosResponse containing the news.
+
 ##### `getTimes`
 
 ```typescript
@@ -180,6 +195,36 @@ public getClassbookEntry({
   - `lessonId`: Lesson ID.
   - `date`: Date of the classbook entry.
 - Returns: A Promise resolving to the classbook entry.
+
+##### `getSurveyById`
+
+```typescript
+public getSurveyById({
+  surveyId
+}: {
+  surveyId: string
+}): Promise<AxiosResponse<BaseResponse<SurveyResponse.Survey>>>
+```
+
+- Retrieves survey by id.
+- Parameters:
+  - `surveyId`: Survey Id.
+- Returns: A Promise resolving to the AxiosResponse containing the survey.
+
+##### `postSurveyVote`
+
+```typescript
+public postSurveyVote(
+  { surveyId }: { surveyId: string },
+  vote: SurveyVoteRequest.Vote
+): Promise<AxiosResponse<BaseResponse<SurveyResponse.Survey>>>
+```
+
+- Posts a vote to a survey.
+- Parameters:
+  - `surveyId`: Survey Id.
+  - `vote`: Vote object.
+- Returns: A Promise resolving to the AxiosResponse containing the updated survey.
 
 ## Important Types
 
